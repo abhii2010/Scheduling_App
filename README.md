@@ -1,6 +1,10 @@
 # Scheduling_App
 Design and implement the API for a minimal scheduling application. 
 
+# How to run
+npm run build
+npm start
+
 # ---------------------------------------------------------------------------------
 
 # Test 1: Create User
