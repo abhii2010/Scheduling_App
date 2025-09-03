@@ -2,8 +2,7 @@
 Design and implement the API for a minimal scheduling application. 
 
 # How to run
-npm run build
-npm start
+npm i > npm run build > npm start
 
 # ---------------------------------------------------------------------------------
 
